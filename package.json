@@ -1,0 +1,20 @@
+{
+    "name": "csv-dashboard",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "install:all": "cd backend && npm install && cd ../frontend && npm install",
+        "start": "node start.js",
+        "backend": "cd backend && npm run dev",
+        "frontend": "cd frontend && npm run dev"
+    },
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "concurrently": "^8.2.2"
+    },
+    "devDependencies": {
+        "autoprefixer": "^10.5.1",
+        "postcss": "^8.5.15",
+        "tailwindcss": "^4.3.1"
+    }
+}
